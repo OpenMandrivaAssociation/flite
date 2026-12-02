@@ -7,11 +7,11 @@
 
 Name:		flite
 Version:	2.2
-Release:	2
+Release:	3
 Summary:	Small, fast speech synthesis engine (text-to-speech)
 Group:		Sound
 License:	MIT
-URL:		https://www.speech.cs.cmu.edu/flite/
+URL:		http://festvox.org/flite/
 Source0:	https://github.com/festvox/flite/archive/v%{version}/%{name}-%{version}.tar.gz
 Source1:	README-ALSA.txt
 #Patch0:		flite-1.4-mga-texi2html_Makefile.patch
